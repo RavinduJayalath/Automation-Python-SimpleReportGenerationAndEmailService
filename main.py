@@ -79,7 +79,7 @@ except Exception as e:
 
 #Email Automation (SMTP)
 EMAIL_ADDRESS = "ravindu.01999@gmail.com"
-EMAIL_PASSWORD = "hatb phxl dvmr lulr"
+EMAIL_PASSWORD = "yourAppPassword"
 
 try:
     msg = EmailMessage()
