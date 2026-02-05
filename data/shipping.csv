@@ -1,0 +1,4 @@
+order_id,shipped_date,delivery_date,shipping_status
+1001,2025-01-21,2025-01-23,Delivered
+1002,2025-01-21,2025-01-25,Delayed
+1003,2025-01-21,,Pending

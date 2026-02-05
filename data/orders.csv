@@ -1,0 +1,4 @@
+order_id,order_date,customer_id,product_name,quantity,unit_price,payment_status
+1001,2025-01-20,C001,Laptop,1,1200,Success
+1002,2025-01-20,C002,Mouse,2,25,Success
+1003,2025-01-20,C003,Keyboard,1,45,Failed

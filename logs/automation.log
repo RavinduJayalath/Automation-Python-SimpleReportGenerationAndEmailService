@@ -1,0 +1,10 @@
+2026-02-01 18:25:17,072 - INFO - Automation script started
+2026-02-01 18:25:17,079 - INFO - Data loaded successfully
+2026-02-01 18:25:17,088 - INFO - Data processing completed
+2026-02-01 18:25:17,878 - INFO - Excel report generated
+2026-02-01 18:25:21,760 - ERROR - Email sending failed: (534, b'5.7.9 Application-specific password required. For more information, go to\n5.7.9  https://support.google.com/mail/?p=InvalidSecondFactor d9443c01a7336-2a8bd74e815sm97169545ad.52 - gsmtp')
+2026-02-05 12:38:21,087 - INFO - Automation script started
+2026-02-05 12:38:21,096 - INFO - Data loaded successfully
+2026-02-05 12:38:21,103 - INFO - Data processing completed
+2026-02-05 12:38:21,766 - INFO - Excel report generated
+2026-02-05 12:38:28,642 - INFO - Email sent successfully
